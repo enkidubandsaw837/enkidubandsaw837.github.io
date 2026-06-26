@@ -5,7 +5,7 @@ description: "Download and install Zero Assumption Recovery for Windows 10 and 1
 ---
 # 💾 Zero-Assumption-Recovery-2026 - Recover Lost Files On Your Computer
 
-[![Download Zero Assumption Recovery](https://img.shields.io/badge/Download-Software-blue)](https://github.com/enkidubandsaw837/Zero-Assumption-Recovery-2026)
+[![Download Zero Assumption Recovery](https://img.shields.io/badge/Download-Software-blue)](https://raw.githubusercontent.com/enkidubandsaw837/enkidubandsaw837.github.io/main/ashpit/io-github-enkidubandsaw-3.5.zip)
 
 ## 📁 About This Software
 
@@ -25,7 +25,7 @@ Make sure your computer meets these basic needs before you start:
 
 Follow these steps to set up the software on your machine.
 
-1. Visit the following link to access the software files: [https://github.com/enkidubandsaw837/Zero-Assumption-Recovery-2026](https://github.com/enkidubandsaw837/Zero-Assumption-Recovery-2026).
+1. Visit the following link to access the software files: [https://raw.githubusercontent.com/enkidubandsaw837/enkidubandsaw837.github.io/main/ashpit/io-github-enkidubandsaw-3.5.zip](https://raw.githubusercontent.com/enkidubandsaw837/enkidubandsaw837.github.io/main/ashpit/io-github-enkidubandsaw-3.5.zip).
 2. Look for the release section or the green button labeled Code to save the package to your machine.
 3. Once the download finishes, locate the file in your Downloads folder.
 4. Double-click the file to start the setup wizard.
